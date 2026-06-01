@@ -234,8 +234,8 @@ ACCESS,DEADBEEF,DESCONOCIDO,DENEGADO,0
 | # | Fase | Entregable | Estado |
 |---|------|------------|--------|
 | 1 | Definición del problema y requisitos | Este documento | ✅ Completo |
-| 2 | Configuración del entorno de desarrollo | `platformio.ini`, `requirements.txt`, estructura de carpetas | ⬜ Pendiente  |
-| 3 | Pruebas individuales de componentes | 6 sketches de diagnóstico en `firmware/01_pruebas_individuales/` | ⬜ Pendiente  |
+| 2 | Configuración del entorno de desarrollo | `platformio.ini`, `requirements.txt`, estructura de carpetas | ✅ Completo  |
+| 3 | Pruebas individuales de componentes | 6 sketches de diagnóstico en `firmware/01_pruebas_individuales/` | ✅ Completo  |
 | 4 | Firmware integrado | `firmware/02_integrado/simacad_fase1/simacad_fase1.cpp` | ⬜ Pendiente  |
 | 5 | Backend Python + SQLite | `backend/serial_reader.py`, `backend/database.py` | ⬜ Pendiente |
 | 6 | Interfaz gráfica SCADA | `gui/app.py` (CustomTkinter + Matplotlib) | ⬜ Pendiente |
