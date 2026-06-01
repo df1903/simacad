@@ -1,0 +1,14 @@
+# PlatformIO — carpeta de build y caché (se regenera automáticamente)
+.pio/
+
+# VS Code — configuración local de PlatformIO (se regenera al abrir el proyecto)
+.vscode/
+
+# Python — bytecode compilado
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
